@@ -30,8 +30,7 @@ Descobri uma paixão pelo desenvolvimento web e estou construindo minha jornada 
 | Projeto | Tecnologias | Link |
 |---|---|---|
 | Calculadora | HTML, CSS, JS | [Acessar](https://joseiuri97.github.io/calculadora) |
-| Portfólio | HTML, CSS | [Acessar](https://joseiuri97.github.io/porfolio) |
-
+| Portfólio | HTML, CSS | [Acessar](https://joseiuri97.github.io/portfolio) |
 ---
 
 ## 📫 Contato
